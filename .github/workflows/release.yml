@@ -70,6 +70,7 @@ jobs:
       - name: Prepare Pages artifact
         run: |
           mkdir -p public/www
+          cp -r www/* public/www/
           cp version.json public/www/version.json
 
       - name: Upload artifact
