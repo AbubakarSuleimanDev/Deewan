@@ -144,7 +144,7 @@ body, body *, p, h1, h2, h3, h4, h5, h6, a, button, input, textarea { letter-spa
     .nav-center { grid-column: 2; grid-row: 1; }
     .nav-right { display: none; }
     .nav-menu { grid-column: 1 / -1; grid-row: 2; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 32px; width: 100%; padding: 8px 0 4px; position: static; background: transparent; box-shadow: none; opacity: 1; pointer-events: auto; transform: none; }
-    .nav-menu a { white-space: nowrap; text-decoration: none; padding: 0; border: none; }
+    .nav-menu a { white-space: nowrap; text-decoration: none; padding: 0; border: none; color: var(--text-secondary);}
 }
 
 /* ============================================================
@@ -251,3 +251,14 @@ body, body *, p, h1, h2, h3, h4, h5, h6, a, button, input, textarea { letter-spa
     .nav-brand h1, .diwan-short-title { font-size: 1.1rem !important; line-height: 1.4 !important; }
 }
 
+/* ===== REDUCED MOTION ACCESSIBILITY ===== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

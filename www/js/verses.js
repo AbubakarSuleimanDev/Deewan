@@ -244,14 +244,30 @@ async function loadChapter() {
 }
 
 function updateNavbarWithBothTitles() {
-    if (!navbarBrand || !currentChapter) return;
-    const diwanTitle = diwanTitles[diwanId] || `الديوان ${diwanId}`;
-    let hurufTitle = currentChapter.title || '';
-    if (!hurufTitle || hurufTitle.trim() === '') hurufTitle = `حرف ${chapterIndex + 1}`;
-    navbarBrand.innerHTML = `
-        <span class="diwan-title-nav">${diwanTitle}</span>
-        <span class="huruf-title-nav">${hurufTitle}</span>
-    `;
+    if (!currentChapter) return;
+    
+    // 1. UPDATE THE DIWAN TITLE (Home Link)
+    const diwanTitleSpan = document.getElementById('dynamicDiwanTitle');
+    if (diwanTitleSpan) {
+        // Grab the specific name from your diwanTitles object based on the URL diwanId
+        const diwanName = diwanTitles[diwanId] || 'الديوان';
+        diwanTitleSpan.textContent = diwanName;
+    }
+
+    // 2. UPDATE THE HURUF (CHAPTER) TITLE
+    const hurufTitleSpan = document.querySelector('.huruf-title-nav');
+    if (hurufTitleSpan) {
+        let hurufTitle = currentChapter.title || '';
+        if (!hurufTitle || hurufTitle.trim() === '') hurufTitle = `حرف ${chapterIndex + 1}`;
+        hurufTitleSpan.textContent = hurufTitle;
+    }
+
+    // 3. UPDATE THE CHAPTER LINK URL
+    const chapterNavLink = document.getElementById('chapterNavLink');
+    if (chapterNavLink) {
+        // If they click the Huruf title, it goes to the chapter index for this specific Diwan
+        chapterNavLink.href = `chapter-index.html?diwan=${diwanId}`;
+    }
 }
 
 // ===== Render (Paint plain → swap in highlighted) =====

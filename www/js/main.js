@@ -231,7 +231,7 @@ document.querySelectorAll('.nav-menu a').forEach(link => {
             e.preventDefault(); return;
         }
         closeAllMenus();
-        if (link.dataset.i18n === 'nav.home') {
+        if (link.id === 'navHomeBtn') {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
@@ -287,7 +287,7 @@ if (rateAppBtn) {
         }
 
         // Your unique Android package ID (from Capacitor config)
-        const packageId = 'com.yourname.diwan'; 
+        const packageId = 'com.khodimuldiwan.diwan'; 
         
         // 1. Try to use Capacitor Native App Launcher (For Android App)
         if (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App) {

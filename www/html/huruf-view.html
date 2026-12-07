@@ -16,7 +16,7 @@
     <meta name="apple-mobile-web-app-title" content="ديوان الشيخ إبراهيم إنياس">
     <meta name="theme-color" content="#8B4513">
 </head>
-<>
+<body>
     <div class="app-container">
         <!-- Navbar -->
         <nav class="navbar">
@@ -26,11 +26,17 @@
                 </button>
             </div> -->
 
-            <div class="nav-left nav-brand">
-                <a href="../index.html" id="navbarBrand" class="nav-brand-link">
-                    <span class="diwan-title-nav">ديوان الشيخ إبراهيم</span>
+            <div class="nav-left nav-brand" style="display: flex; align-items: center; gap: 8px; direction: rtl;">
+                <!-- Chapter Link (Huruf Title) -->
+                <a href="#" id="chapterNavLink" class="nav-brand-link">
                     <span class="huruf-title-nav"></span>
                 </a>
+
+                <!-- Home Link (Dynamic Diwan Title) -->
+                <a href="../index.html" class="nav-brand-link">
+                    <span class="diwan-title-nav" id="dynamicDiwanTitle">ديوان الشيخ إبراهيم</span>
+                </a>  
+
             </div>
 
             <div></div>

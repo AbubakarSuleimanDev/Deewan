@@ -1,9 +1,13 @@
 {
-    "app": {
-        "title": "Diwan de Shehu Ibrahim Inyass",
-        "subtitle": "Sélectionnez Diwan à lire",
-        "footer": "Tous droits réservés © 2024 | Diwan de Shehu Ibrahim Inyass"
-    },
+  "app": {
+    "title": "Diwan de Shehu Ibrahim Inyass",
+    "subtitle": "Sélectionnez Diwan à lire",
+    "footer": "Tous droits réservés © 2024 | Diwan de Shehu Ibrahim Inyass",
+    "ver_up_to_date": "Vous utilisez la dernière version",
+    "ver_update_ready": "Une nouvelle version est prête",
+    "ver_update_btn": "Mise à jour dispo",
+    "ver_new_badge": "Nouveau"
+  },
     "nav": {
         "home": "Accueil",
         "theme": "Thèmes",

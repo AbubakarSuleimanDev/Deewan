@@ -249,3 +249,15 @@ body {
     .font-size-control input[type="range"] { max-width: 100%; }
     .nav-brand h1, .diwan-short-title { font-size: 1.1rem !important; line-height: 1.4 !important; }
 }
+
+/* ===== REDUCED MOTION ACCESSIBILITY ===== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

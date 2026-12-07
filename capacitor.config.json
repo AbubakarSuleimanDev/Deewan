@@ -1,6 +1,6 @@
 {
   "appId": "com.khodimuldiwan.diwan",
-  "appName": "Diwan Inyass",
+  "appName": "Deewan Inyass",
   "webDir": "www",
   "plugins": {
   "CapacitorHttp": { "enabled": true }

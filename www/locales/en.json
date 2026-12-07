@@ -1,9 +1,13 @@
 {
-    "app": {
-        "title": "Diwan of Shehu Ibrahim Inyass",
-        "subtitle": "Select Diwan to Read",
-        "footer": "All rights reserved © 2024 | Diwan of Shehu Ibrahim Inyass"
-    },
+  "app": {
+    "title": "Diwan of Shehu Ibrahim Inyass",
+    "subtitle": "Select Diwan to Read",
+    "footer": "All rights reserved © 2024 | Diwan of Shehu Ibrahim Inyass",
+    "ver_up_to_date": "You're using the latest version",
+    "ver_update_ready": "A newer version is ready",
+    "ver_update_btn": "Update available",
+    "ver_new_badge": "New"
+  },
     "nav": {
         "home": "Home",
         "theme": "Themes",
